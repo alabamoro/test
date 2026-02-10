@@ -1,0 +1,4 @@
+input x = 2
+input y= 3
+z=x+y
+output z
